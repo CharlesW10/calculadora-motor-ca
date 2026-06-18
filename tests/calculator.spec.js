@@ -12,7 +12,7 @@ test('calculadora abre, filtra, calcula, exporta, importa e resiste ao localStor
     localStorage.setItem('motor_ca_web_motores_v1', '{json invalido');
   });
 
-  await page.goto('/');
+  await page.goto(process.env.BASE_URL || '/');
   await expect(page).toHaveTitle(/Motor CA/);
   await expect(page.locator('.tabbtn', { hasText: 'Calculadora' })).toBeVisible();
   await expect(page.locator('.tabbtn', { hasText: 'Biblioteca' })).toBeVisible();
