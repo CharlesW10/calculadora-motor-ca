@@ -1,0 +1,14 @@
+{
+  "name": "calculadora-motor-ca",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora estatica de Motor CA para GitHub Pages.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0"
+  }
+}
+
